@@ -12,13 +12,15 @@ pipeline{
 
         stage('Build Image'){
             steps{
-                bat "docker build -t=sdahiwale/seleniumdocker ."
+                bat "docker build -t=sdahiwale/seleniumdocker:latest ."
             }
         }
 
         stage('Push Image'){
             steps{
-                bat "docker push sdahiwale/seleniumdocker"
+                bat "docker push sdahiwale/seleniumdocker:latest"
+                bat "docker tag sdahiwale/seleniumdocker:latest sdahiwale/seleniumdocker:%env.BUILD_NUMBER%"
+                bat "docker push sdahiwale/seleniumdocker:%env.BUILD_NUMBER%"
             }
         }
 
