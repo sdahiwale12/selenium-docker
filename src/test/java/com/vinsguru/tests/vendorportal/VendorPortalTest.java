@@ -4,24 +4,26 @@ import com.vinsguru.pages.vendorportal.DashboardPage;
 import com.vinsguru.pages.vendorportal.LoginPage;
 import com.vinsguru.tests.AbstractTest;
 import com.vinsguru.tests.vendorportal.model.VendorPortalTestData;
+import com.vinsguru.util.DatabaseUtil;
 import com.vinsguru.util.JsonUtil;
 import org.testng.Assert;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
 
-public class  VendorPortalTest extends AbstractTest {
+public class   VendorPortalTest extends AbstractTest {
 
     private LoginPage loginPage;
     private DashboardPage dashboardPage;
     private VendorPortalTestData testData;
 
     @BeforeTest
-    @Parameters("testDataPath")
-    public void setPageObjects(String testDataPath){
+    @Parameters("testDataId")
+    public void setPageObjects(String testDataId){
         this.loginPage = new LoginPage(driver);
         this.dashboardPage = new DashboardPage(driver);
-        this.testData = JsonUtil.getTestData(testDataPath, VendorPortalTestData.class);
+        //this.testData = JsonUtil.getTestData(testDataPath, VendorPortalTestData.class);
+        this.testData = DatabaseUtil.getVendorPortalTestData(testDataId);
     }
 
     @Test

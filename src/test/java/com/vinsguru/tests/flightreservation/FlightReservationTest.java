@@ -3,7 +3,7 @@ package com.vinsguru.tests.flightreservation;
 import com.vinsguru.pages.flightreservation.*;
 import com.vinsguru.tests.AbstractTest;
 import com.vinsguru.tests.flightreservation.model.FlightReservationTestData;
-import com.vinsguru.util.JsonUtil;
+import com.vinsguru.util.DatabaseUtil;
 import org.testng.Assert;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;
@@ -14,9 +14,10 @@ public class FlightReservationTest extends AbstractTest {
     private FlightReservationTestData testData;
 
     @BeforeTest
-    @Parameters("testDataPath")
-    public void setParameters(String testDataPath){
-        this.testData = JsonUtil.getTestData(testDataPath, FlightReservationTestData.class);
+    @Parameters("testDataId")
+    public void setParameters(String testDataId){
+        //this.testData = JsonUtil.getTestData(testDataPath, FlightReservationTestData.class);
+        this.testData = DatabaseUtil.getFlightReservationTestData(testDataId);
     }
 
     @Test
