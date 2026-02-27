@@ -1,11 +1,10 @@
-package com.vinsguru.tests.vendorportal;
+package com.tests.vendorportal;
 
-import com.vinsguru.pages.vendorportal.DashboardPage;
-import com.vinsguru.pages.vendorportal.LoginPage;
-import com.vinsguru.tests.AbstractTest;
-import com.vinsguru.tests.vendorportal.model.VendorPortalTestData;
-import com.vinsguru.util.DatabaseUtil;
-import com.vinsguru.util.JsonUtil;
+import com.pages.vendorportal.DashboardPage;
+import com.pages.vendorportal.LoginPage;
+import com.tests.AbstractTest;
+import com.tests.vendorportal.model.VendorPortalTestData;
+import com.util.DatabaseUtil;
 import org.testng.Assert;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;

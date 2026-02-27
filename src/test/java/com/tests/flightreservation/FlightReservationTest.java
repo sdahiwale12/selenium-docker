@@ -1,9 +1,9 @@
-package com.vinsguru.tests.flightreservation;
+package com.tests.flightreservation;
 
-import com.vinsguru.pages.flightreservation.*;
-import com.vinsguru.tests.AbstractTest;
-import com.vinsguru.tests.flightreservation.model.FlightReservationTestData;
-import com.vinsguru.util.DatabaseUtil;
+import com.pages.flightreservation.*;
+import com.tests.AbstractTest;
+import com.tests.flightreservation.model.FlightReservationTestData;
+import com.util.DatabaseUtil;
 import org.testng.Assert;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;

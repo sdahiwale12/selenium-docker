@@ -1,7 +1,6 @@
-package com.vinsguru.util;
+package com.util;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.vinsguru.tests.vendorportal.model.VendorPortalTestData;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -20,6 +19,4 @@ public class JsonUtil {
         }
         return null;
     }
-
-
 }

@@ -1,6 +1,6 @@
-package com.vinsguru.listeners;
+package com.listeners;
 
-import com.vinsguru.util.Constants;
+import com.util.Constants;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.testng.ITestListener;

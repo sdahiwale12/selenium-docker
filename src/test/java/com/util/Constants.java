@@ -1,4 +1,4 @@
-package com.vinsguru.util;
+package com.util;
 
 public class Constants {
 

@@ -1,8 +1,8 @@
-package com.vinsguru.tests;
+package com.tests;
 
-import com.vinsguru.listeners.TestListener;
-import com.vinsguru.util.ConfigReader;
-import com.vinsguru.util.Constants;
+import com.listeners.TestListener;
+import com.util.ConfigReader;
+import com.util.Constants;
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.Capabilities;
 import org.openqa.selenium.WebDriver;
