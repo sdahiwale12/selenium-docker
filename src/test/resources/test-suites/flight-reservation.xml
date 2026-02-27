@@ -6,28 +6,28 @@
 <!--        <parameter name="testDataPath" value="test-data/flight-reservation/passenger-1.json" />-->
         <parameter name="testDataId" value="FLIGHT_REG_001"/>
         <classes>
-            <class name="com.vinsguru.tests.flightreservation.FlightReservationTest"/>
+            <class name="com.tests.flightreservation.FlightReservationTest"/>
         </classes>
     </test>
     <test name="passengers-count-2">
 <!--        <parameter name="testDataPath" value="test-data/flight-reservation/passenger-2.json" />-->
         <parameter name="testDataId" value="FLIGHT_REG_002"/>
         <classes>
-            <class name="com.vinsguru.tests.flightreservation.FlightReservationTest"/>
+            <class name="com.tests.flightreservation.FlightReservationTest"/>
         </classes>
     </test>
     <test name="passengers-count-3">
 <!--        <parameter name="testDataPath" value="test-data/flight-reservation/passenger-3.json" />-->
         <parameter name="testDataId" value="FLIGHT_REG_003"/>
         <classes>
-            <class name="com.vinsguru.tests.flightreservation.FlightReservationTest"/>
+            <class name="com.tests.flightreservation.FlightReservationTest"/>
         </classes>
     </test>
     <test name="passengers-count-4">
 <!--        <parameter name="testDataPath" value="test-data/flight-reservation/passenger-4.json" />-->
         <parameter name="testDataId" value="FLIGHT_REG_004"/>
         <classes>
-            <class name="com.vinsguru.tests.flightreservation.FlightReservationTest"/>
+            <class name="com.tests.flightreservation.FlightReservationTest"/>
         </classes>
     </test>
 </suite>
